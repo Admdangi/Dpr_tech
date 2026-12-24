@@ -1,4 +1,4 @@
- <!-- <!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -530,14 +530,13 @@
     {
       username: 'user1',
       password: '1111',
-      upiId: 'user1@upi',
-      payeeName: 'User One'
+      upiId: '7225006612@ybl'
     },
     {
       username: 'user2',
       password: '2222',
       upiId: 'user2@upi',
-      payeeName: 'User Two'
+      
     }
   ];
 
@@ -799,63 +798,9 @@
 
 </script>
 </body>
-<script>
+<!-- <script>
   setInterval(function(){
     location.reload();
   }, 1000); 
-</script>
-</html> -->
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dpr_tech</title>
-  <style>
-    *{
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-    
-    #home{
-      padding-top:env(safe-area-inset-top);
-      width: 100%;
-      height: 100vh;
-      background-color: #de2c8e;
-      text-align: center;
-     
-      align-items: center;
-      justify-content: center;
-    }
-  </style>
-</head>
-<body>
-  <div id="home">
-    <h1 style="color: rgba(23, 219, 59, 0.9); font-size: 3rem;">Welcome to Dpr_tech</h1>
-    <br><br>
-    <h3 style="color: rgba(19, 29, 173, 0.5); font-size: 1.5rem;">This page is created by Dheeraj Dangi</h3>
-    <h4 style="color:#de2c8e; font-weight: bolder;">hello from tech world</h4>
-  </div>
-
-</body>
-<script>
-  function showOffilineMessage(){
-    document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100vh;"><h1 style="color:red;">You are offline. Please check your internet connection.</h1></div>';
-    document.body.innerHTML += '<button onclick="location.reload()">Reload</button>';
-  }
-
-  try{
-    const response = await fetch("https://admdangi.github.io/Dpr_tech/");
-    if (!response.ok){
-      throw new Error("Network response was not ok");
-    }
-    const data = await response.json();
-  } catch (error) {
-    showOffilineMessage();
-  }
-  setInterval(function(){
-    location.reload();
-  }, 2000); 
-</script>
+</script> -->
 </html>
