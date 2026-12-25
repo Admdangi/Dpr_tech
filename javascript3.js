@@ -1,4 +1,4 @@
-const CURRENT_VERSION = "1.0.1";
+const CURRENT_VERSION = "1.0.2";
 const savedVersion = localStorage.getItem("site_version");
 if(savedVersion !== CURRENT_VERSION){
     localStorage.removeItem("user_token");
